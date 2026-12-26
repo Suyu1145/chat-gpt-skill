@@ -1,0 +1,17 @@
+.DS_Store
+.env
+.env.*
+private/
+data/
+outputs/
+*.sav
+*.zsav
+*.spv
+*.dat
+*.out
+*.docx
+*.pdf
+*.xlsx
+*.csv
+*.zip
+__pycache__/
